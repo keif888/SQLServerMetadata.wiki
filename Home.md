@@ -39,10 +39,10 @@ Right clicking on an object in the graph, and selecting Find Object, will locate
 
 
 # How To Setup and Use.
-To use this tool, you will have to run the setup.exe file included in the ZIP'd installation.
-This will deploy the command line tools to execute either SQL 2005 or SQL 2008 SSIS package analysis, and the reports that can be loaded into a Reporting Server.
+To use this tool, you will have to run the msi file associated with the release.
+This will deploy the command line tools to execute analysis for SSIS, SSRS, SSAS and SQL Server versions 2005 through 2017, and the reports that can be loaded into a Reporting Server.
 
-Before executing the tool, you will need to create a database on either SQL 2005 or SQL 2008.  The first execution of the Dependency Analyzer will create the required objects in this database.
+Before executing the tool, you will need to create a database in and SQL Server instance.  The first execution of the Dependency Analyzer will create the required objects in this database.
 
 Now you can analyse your SSIS, Analysis Services, Databases or Reporting Server items.
 To run the analysis execute the appropriate DependencyAnalyzer.exe (sorry about the American Spelling), specifying the server and database where the meta data is to be saved, and the other parameters.
